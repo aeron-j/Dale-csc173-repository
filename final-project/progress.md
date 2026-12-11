@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** Aeron Jay C. Dale, 2023-0795  
 **Date:** December 11, 2026  
-**Repository:** https://github.com/aeron-j/Dale-csc173-repository  
+**Repository:** [https://github.com/aeron-j/Dale-csc173-repository](https://github.com/aeron-j/Dale-csc173-repository)   
 
 
 ## 📊 Current Status
