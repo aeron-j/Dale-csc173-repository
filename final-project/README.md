@@ -150,7 +150,7 @@ The matrix shows that the model almost never confuses one container class with a
 
 ### Demo
 - Sample predictions are shown in the Introduction.
-- Video: [Add the demo video link here after recording]
+- Video: [[Mosquito Breeding Site Detector - Application Demo](https://youtu.be/ndll4b2Hxrg?si=ibJFF_2MtwAYZfUU)]
 
 **Extra: offline browser app.** The trained model was exported to ONNX at 320, 416 and 640 px, and wrapped in a React web app that runs the model on the device with ONNX Runtime Web. It supports live camera scanning and photo analysis, and keeps working offline after the first visit. The code is in the [`mosquito-breeding-site-detector/`](mosquito-breeding-site-detector/) folder, and a live copy is at https://aeron-j.github.io/mosquito-breeding-site-detector/. On the author's phone, using the CPU only, the Fast (320) setting ran at about 3 frames per second and Balanced (416) at about 2 per second. A GPU mode gave wrong results on that phone and was removed.
 
