@@ -13,6 +13,7 @@ Dengue is spread by Aedes mosquitoes, which breed in small containers of standin
 - [Related Work](#related-work)
 - [Methodology](#methodology)
 - [Experiments & Results](#experiments--results)
+- [Full Project Presentation](#full-project-presentation)
 - [Discussion](#discussion)
 - [Ethical Considerations](#ethical-considerations)
 - [Conclusion](#conclusion)
@@ -153,6 +154,11 @@ The matrix shows that the model almost never confuses one container class with a
 - Video: [[Mosquito Breeding Site Detector - Application Demo](https://youtu.be/ndll4b2Hxrg?si=ibJFF_2MtwAYZfUU)]
 
 **Extra: offline browser app.** The trained model was exported to ONNX at 320, 416 and 640 px, and wrapped in a React web app that runs the model on the device with ONNX Runtime Web. It supports live camera scanning and photo analysis, and keeps working offline after the first visit. The code is in the [`mosquito-breeding-site-detector/`](mosquito-breeding-site-detector/) folder, and a live copy is at https://aeron-j.github.io/mosquito-breeding-site-detector/. On the author's phone, using the CPU only, the Fast (320) setting ran at about 3 frames per second and Balanced (416) at about 2 per second. A GPU mode gave wrong results on that phone and was removed.
+
+## Full Project Presentation
+[![Mosquito Breeding Site Detector - Full Project Presentation](https://img.youtube.com/vi/OtRVn6dgMkE/hqdefault.jpg)](https://youtu.be/OtRVn6dgMkE)
+
+Watch the full project presentation on YouTube: [Mosquito Breeding Site Detector - Full Project Presentation](https://youtu.be/OtRVn6dgMkE)
 
 ## Discussion
 - **Strengths:** The model is small (6.5 MB) and fast (5.4 ms per image on a T4). It trained to a stable result in 50 epochs, almost never mixes up classes, and finds coconut shells and drain inlets very reliably.
